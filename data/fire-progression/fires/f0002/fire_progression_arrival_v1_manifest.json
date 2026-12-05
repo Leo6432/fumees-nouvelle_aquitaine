@@ -328,7 +328,7 @@
       "categories": [
         {
           "category": "firms_extent_snapshot",
-          "point_count": 63
+          "point_count": 59
         },
         {
           "category": "historical_support",
@@ -337,6 +337,28 @@
         {
           "category": "observed_front",
           "area_km2": 4.75
+        }
+      ]
+    },
+    {
+      "snapshot_index": 15,
+      "pass_time_utc": "2026-12-05T02:17:00+00:00",
+      "dt_local": "2026-12-05T03:17:00+01:00",
+      "coherence_level": "indisponible",
+      "coherence_fraction": 0.0,
+      "projection_displayed": false,
+      "categories": [
+        {
+          "category": "firms_extent_snapshot",
+          "point_count": 67
+        },
+        {
+          "category": "historical_support",
+          "area_km2": 7.938
+        },
+        {
+          "category": "observed_front",
+          "area_km2": 4.688
         }
       ]
     }
