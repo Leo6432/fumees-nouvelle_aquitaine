@@ -559,6 +559,50 @@
           "area_km2": 4.938
         }
       ]
+    },
+    {
+      "snapshot_index": 25,
+      "pass_time_utc": "2026-12-26T12:08:00+00:00",
+      "dt_local": "2026-12-26T13:08:00+01:00",
+      "coherence_level": "indisponible",
+      "coherence_fraction": 0.0,
+      "projection_displayed": false,
+      "categories": [
+        {
+          "category": "firms_extent_snapshot",
+          "point_count": 117
+        },
+        {
+          "category": "historical_support",
+          "area_km2": 8.5
+        },
+        {
+          "category": "observed_front",
+          "area_km2": 0.562
+        }
+      ]
+    },
+    {
+      "snapshot_index": 26,
+      "pass_time_utc": "2026-12-26T12:53:00+00:00",
+      "dt_local": "2026-12-26T13:53:00+01:00",
+      "coherence_level": "indisponible",
+      "coherence_fraction": 0.0,
+      "projection_displayed": false,
+      "categories": [
+        {
+          "category": "firms_extent_snapshot",
+          "point_count": 120
+        },
+        {
+          "category": "historical_support",
+          "area_km2": 8.5
+        },
+        {
+          "category": "observed_front",
+          "area_km2": 3.75
+        }
+      ]
     }
   ]
 }
