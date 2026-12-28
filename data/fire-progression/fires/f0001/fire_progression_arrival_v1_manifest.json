@@ -142,6 +142,28 @@
           "area_km2": 2.625
         }
       ]
+    },
+    {
+      "snapshot_index": 6,
+      "pass_time_utc": "2026-12-28T12:16:00+00:00",
+      "dt_local": "2026-12-28T13:16:00+01:00",
+      "coherence_level": "indisponible",
+      "coherence_fraction": 0.0,
+      "projection_displayed": false,
+      "categories": [
+        {
+          "category": "firms_extent_snapshot",
+          "point_count": 24
+        },
+        {
+          "category": "historical_support",
+          "area_km2": 9.562
+        },
+        {
+          "category": "observed_front",
+          "area_km2": 2.188
+        }
+      ]
     }
   ]
 }
