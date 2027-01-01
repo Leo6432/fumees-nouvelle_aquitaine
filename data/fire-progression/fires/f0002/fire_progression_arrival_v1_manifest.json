@@ -138,7 +138,7 @@
         },
         {
           "category": "observed_front",
-          "area_km2": 2.062
+          "area_km2": 1.5
         }
       ]
     },
@@ -226,7 +226,7 @@
         },
         {
           "category": "observed_front",
-          "area_km2": 2.25
+          "area_km2": 1.312
         }
       ]
     },
@@ -337,6 +337,50 @@
         {
           "category": "observed_front",
           "area_km2": 2.25
+        }
+      ]
+    },
+    {
+      "snapshot_index": 15,
+      "pass_time_utc": "2027-01-01T01:13:00+00:00",
+      "dt_local": "2027-01-01T02:13:00+01:00",
+      "coherence_level": "indisponible",
+      "coherence_fraction": 0.0,
+      "projection_displayed": false,
+      "categories": [
+        {
+          "category": "firms_extent_snapshot",
+          "point_count": 55
+        },
+        {
+          "category": "historical_support",
+          "area_km2": 5.625
+        },
+        {
+          "category": "observed_front",
+          "area_km2": 3.812
+        }
+      ]
+    },
+    {
+      "snapshot_index": 16,
+      "pass_time_utc": "2027-01-01T02:53:00+00:00",
+      "dt_local": "2027-01-01T03:53:00+01:00",
+      "coherence_level": "indisponible",
+      "coherence_fraction": 0.0,
+      "projection_displayed": false,
+      "categories": [
+        {
+          "category": "firms_extent_snapshot",
+          "point_count": 64
+        },
+        {
+          "category": "historical_support",
+          "area_km2": 5.938
+        },
+        {
+          "category": "observed_front",
+          "area_km2": 2.938
         }
       ]
     }
